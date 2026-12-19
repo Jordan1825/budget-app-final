@@ -13,5 +13,10 @@
   <body>
     <h1>Zero-Based Budgeter</h1>
     <p>Every dollar gets a job.</p>
+    <form action="/budget" method="get">
+    <input type="text" name ="username">
+    <button type="submit">Enter name</button>
+
+    </form>
   </body>
 </html>
